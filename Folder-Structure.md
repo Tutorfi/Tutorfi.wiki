@@ -4,3 +4,4 @@ Ex: The account folder contains the routers to create, setup, delete, etc ... an
 
 The only different folder is the model folder, where we make queries to the database, setup the database, and connect to the database.
 
+The public folder contains all the html templates, including the css and if needed js.
