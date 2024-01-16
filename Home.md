@@ -3,7 +3,7 @@ Welcome to the Tutorfy wiki!
 ## Getting Started with development
 1. Clone this repo
 2. Install docker desktop
-3. `cd` into `./Tutorixa/build/` and run `InstallDev.{sh/bat}` (choose sh (linux) or bat (windows) depending on system)
+3. `cd` into `./Tutorfy/build/` and run `InstallDev.{sh/bat}` (choose sh (linux) or bat (windows) depending on system)
 4. Install golang and install npm or nodejs
 5. run `go mod download`
 
