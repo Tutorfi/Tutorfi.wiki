@@ -1,6 +1,6 @@
-Welcome to the Tutorixa wiki!
+Welcome to the Tutorfy wiki!
 
-## Getting Started
+## Getting Started with development
 1. Clone this repo
 2. Install docker desktop
 3. `cd` into `./Tutorixa/build/` and run `InstallDev.{sh/bat}` (choose sh (linux) or bat (windows) depending on system)
