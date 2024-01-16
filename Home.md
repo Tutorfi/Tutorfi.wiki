@@ -4,8 +4,9 @@ Welcome to the Tutorfi wiki!
 1. Clone this repo
 2. Install docker desktop
 3. `cd` into `./Tutorfi/build/` and run `InstallDev.{sh/bat}` (choose sh (linux) or bat (windows) depending on system)
-4. Install golang and install npm or nodejs
-5. run `go mod download`
+4. Install golang and install npm or nodejs (optional: for syntax hightlighting)
+5. run `go mod download` (optional)
+6. visit localhost:8000
 
 To see changes when modifying .templ files run `templ generate` or if you want to hot reload templ files run `templ generate --watch`
 
