@@ -7,7 +7,7 @@ The only different folder is the model and pages folder, where in the model fold
 
 The public folder contains all the html templates, including the css and if needed js.
 
-## Public folder
+### Public folder
 Contains the html templates with css and js.
 
 The templates folder contains the reusable components, ex, header, footer, sign in/out, etc...
