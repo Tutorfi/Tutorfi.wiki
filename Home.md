@@ -26,5 +26,6 @@ You can follow [this](https://golangci-lint.run/usage/install/#local-installatio
 Auto-linter:
 ```bash
 go fmt {directory}
-templ fmt ./...
+go fmt ./...
+templ fmt .
 ```
