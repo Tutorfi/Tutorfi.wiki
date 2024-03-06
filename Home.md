@@ -29,3 +29,9 @@ go fmt {directory}
 go fmt ./...
 templ fmt .
 ```
+
+CSS:
+
+We use `stylelint` for CSS linting.
+See [stylelint](https://stylelint.io/user-guide/get-started) to install.
+To run locally - `npx stylelint "**/*.css"`.
