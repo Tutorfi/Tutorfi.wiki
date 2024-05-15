@@ -1,5 +1,7 @@
 # Create an Organization
 
-# Groups
+## Enable/Disable Organization for accounts
+
+# Groups within the Organization
 
 # Tags
